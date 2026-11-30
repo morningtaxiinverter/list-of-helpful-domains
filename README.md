@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/ylAwljo8iHdgmVw1k)
+[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/4SdUu8xRPhaVlJwGl)
 
 </div>
 
@@ -217,7 +217,7 @@
 
 <div align="center">
 
-[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/ylAwljo8iHdgmVw1k)
+[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/4SdUu8xRPhaVlJwGl)
 
 </div>
 
@@ -313,7 +313,7 @@ Yes — the domain list can be used with filtering software.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/ylAwljo8iHdgmVw1k)
+[![Download Porn Domains](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e74c3c?style=for-the-badge&logo=github)](https://share.google/4SdUu8xRPhaVlJwGl)
 
 </div>
 
